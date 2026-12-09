@@ -1,0 +1,18 @@
+# Default: Auto-detect text files and keep Unix line endings (LF) everywhere
+* text=auto eol=lf
+
+# Windows-specific scripts that strictly require CRLF to run properly
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Explicitly protect common binary formats from accidental line-ending changes
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.exe binary
+*.dll binary
